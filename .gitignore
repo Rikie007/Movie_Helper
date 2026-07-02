@@ -1,0 +1,8 @@
+venv/
+.env
+tmdb_cache.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.log
